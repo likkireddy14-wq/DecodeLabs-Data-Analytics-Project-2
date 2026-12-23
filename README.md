@@ -145,3 +145,16 @@ By applying data cleaning techniques, statistical methods, and visualization in 
 **Tool:** Microsoft Excel  
 **Dataset Size:** 1,200 Records  
 **Status:** Completed
+   
+## Project Screenshot
+
+This screenshot shows my completed Data Cleaning and Preparation work using Microsoft Excel.
+
+![Project Screenshot](Screenshot%202026-12-23%20220004.png)
+
+### Work Completed
+- Checked missing values.
+- Removed duplicate records.
+- Corrected date formatting.
+- Checked numerical values.
+- Prepared the dataset for analysis.
